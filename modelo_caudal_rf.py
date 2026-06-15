@@ -29,9 +29,6 @@ z_95 = 1.96
 
 columnas_originales = {
     "Fecha": "fecha",
-    "SDT": "sdt",
-    "NO3": "no3",
-    "Turbiedad": "turbiedad",
     "Precipitaciones Arclim": "precipitaciones",
     "Temperatura Arclim": "temperatura",
     "Nieve Acumulada Arclim": "nieve_acumulada",
